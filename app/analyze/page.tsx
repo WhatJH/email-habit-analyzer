@@ -42,13 +42,18 @@ export default function AnalyzePage() {
   return (
     <main className="min-h-screen bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 text-slate-50">
       <div className="max-w-3xl mx-auto px-4 py-10 space-y-6">
-        <header className="mb-2">
-          <h1 className="text-3xl md:text-4xl font-bold mb-3">
-            메일 습관 분석기
+        <header className="mb-2 space-y-2">
+          <span className="inline-flex items-center rounded-full bg-slate-800/80 px-3 py-1 text-[11px] font-medium text-slate-300">
+            STEP 1 · 메일 사용 습관 체크
+          </span>
+
+          <h1 className="text-3xl md:text-4xl font-bold">
+            메일 습관 진단 검사
           </h1>
+
           <p className="text-slate-300 text-sm md:text-base">
-            몇 가지 질문에 답하면, 현재 메일 사용 습관과 정리 난이도,
-            그리고 대략적인 디지털 탄소 발자국을 진단해 드립니다.
+            간단한 질문에 답하면, 메일 사용 습관과 정리 난이도,
+            그리고 예상되는 디지털 탄소 배출량을 쉽게 확인할 수 있어요.
           </p>
         </header>
 
@@ -63,7 +68,20 @@ export default function AnalyzePage() {
           {result ? (
             <>
               <AnalysisResultCard result={result} />
-              <CleanupPlanPreview result={result} />
+
+              {/* 👇 메일 정리 기준 우선순위 가이드 강조 섹션 */}
+              <section className="mt-2 rounded-2xl border border-emerald-500/40 bg-emerald-950/20 px-4 py-4 md:px-5 md:py-5 space-y-3">
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="inline-flex items-center rounded-full bg-emerald-500/15 px-3 py-1 text-[11px] font-semibold text-emerald-300 tracking-wide">
+                    메일 정리 기준 우선순위 가이드
+                  </span>
+                  <span className="text-[11px] text-emerald-100/80">
+                    · 어떤 메일부터 비우면 좋은지 한눈에 정리해 드려요.
+                  </span>
+                </div>
+
+                <CleanupPlanPreview result={result} />
+              </section>
             </>
           ) : (
             <p className="text-xs text-slate-500">
