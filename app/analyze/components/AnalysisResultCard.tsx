@@ -1,4 +1,3 @@
-// app/analyze/components/AnalysisResultCard.tsx
 "use client";
 
 import { AnalysisResult } from "../lib/mailHabit";
