@@ -1,4 +1,3 @@
-// app/analyze/components/MainSurvey.tsx
 "use client";
 
 import { Dispatch, SetStateAction } from "react";
@@ -27,7 +26,8 @@ export default function MainSurvey({
     key: K,
     value: Answers[K],
   ) => {
-    setAnswers(prev => ({ ...prev, [key]: value }));
+    // 🔥 prev 타입 명시
+    setAnswers((prev: Answers) => ({ ...prev, [key]: value }));
   };
 
   return (
@@ -118,7 +118,7 @@ function QuestionBlock<T extends string>({
     <div>
       <p className="text-sm font-medium mb-2">{title}</p>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-2">
-        {options.map(opt => {
+        {options.map((opt: { value: T; label: string }) => { // 🔥 opt 타입 명시
           const selected = value === opt.value;
           return (
             <button
