@@ -38,7 +38,7 @@ export default function CleanupPlanPreview({ result }: CleanupPlanPreviewProps) 
     <section className="border-t border-slate-800 pt-6 space-y-6">
       <div>
         <h2 className="text-lg font-semibold mb-1">
-          2. 결과 기반 7일 메일 정리 루틴
+          3. 결과 기반 7일 메일 정리 루틴
         </h2>
         <p className="text-xs text-slate-400">
           아래 루틴은 형님의 메일 패턴을 바탕으로 생성된 초안입니다.
