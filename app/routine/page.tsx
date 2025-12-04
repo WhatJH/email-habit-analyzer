@@ -86,8 +86,8 @@ export default function RoutinePage() {
           </div>
 
           <p className="text-xs md:text-sm text-slate-300">
-            Analyze 페이지에서 생성한 정리 루틴을, 여기서 투두처럼 체크하면서 진행해 보세요.
-          </p>
+          생성한 루틴을, 이곳에서 하나씩 체크하며 실천해 보세요.    
+                </p>
 
           <p className="inline-flex items-center gap-2 rounded-full border border-slate-700 bg-slate-900/80 px-3 py-1 text-[11px] text-slate-300">
             <span className="h-2 w-2 rounded-full bg-emerald-400" />
@@ -172,7 +172,7 @@ export default function RoutinePage() {
                               }
                               className="rounded-lg bg-emerald-500/90 px-3 py-1 text-[11px] font-semibold text-slate-950 hover:bg-emerald-400"
                             >
-                              Gmail에서 실행
+                              이동
                             </button>
                           )}
                         </div>
